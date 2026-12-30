@@ -1,0 +1,9 @@
+{
+  "name": "meshbudget",
+  "description": "Zero-dependency D library to inspect binary GLB (glTF 2.0) and binary STL headers and estimate WebGL GPU VRAM budgets — maintained by 3D GPT (https://3dgpt.net/).",
+  "homepage": "https://3dgpt.net/",
+  "authors": ["3D GPT <support@3dgpt.net>"],
+  "copyright": "Copyright © 2026, 3D GPT",
+  "license": "MIT",
+  "targetType": "library"
+}
